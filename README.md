@@ -359,4 +359,5 @@ order by o.fy_start;
 | `reference/vendor_alias.csv` | Standard names for vendors with spelling or trading-name variants |
 | `reference/top_vendors.csv` | The 324 largest vendors (about 80% of spending), checked for name variants |
 | `reference/vendor_match_reviewed.csv` | Vendor name matches reviewed by hand |
+
 To re-run the notebooks, place the unzipped CSV in data/clean/ and the reference files in data/reference/.
