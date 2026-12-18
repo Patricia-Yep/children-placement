@@ -354,8 +354,9 @@ order by o.fy_start;
 | `01_tables_and_views.sql` | Builds the database tables and the `payments_report` view |
 | `01b_reload_cost_centres.sql` | Reloads cost centres after the encoding fix |
 | `05_children_placements.sql` | Children's placement view and all queries in this report |
-| `data/clean/payments_clean.csv` | Cleaned payments used for all the analysis |
-| `data/reference/expense_category_map.csv` | Maps each expense account to a broader spending category |
-| `data/reference/vendor_alias.csv` | Standard names for vendors with spelling or trading-name variants |
-| `data/reference/top_vendors.csv` | The 324 largest vendors (about 80% of spending), checked for name variants |
-| `data/reference/vendor_match_reviewed.csv` | Vendor name matches reviewed by hand |
+| `payments_clean.zip` | Cleaned payments used for all the analysis |
+| `reference/expense_category_map.csv` | Maps each expense account to a broader spending category |
+| `reference/vendor_alias.csv` | Standard names for vendors with spelling or trading-name variants |
+| `reference/top_vendors.csv` | The 324 largest vendors (about 80% of spending), checked for name variants |
+| `reference/vendor_match_reviewed.csv` | Vendor name matches reviewed by hand |
+To re-run the notebooks, place the unzipped CSV in data/clean/ and the reference files in data/reference/.
